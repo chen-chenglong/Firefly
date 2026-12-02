@@ -21,7 +21,9 @@ image: "/post/new-student-handbook/cover.webp"
 
 站长微信号：
 
-buxizhihouhao   
+buxizhizhouhao  
+
+谐音：不系之舟号   
 
 复制以上微信号，打开微信添加好友即可。   
 
